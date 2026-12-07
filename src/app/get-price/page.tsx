@@ -16,10 +16,11 @@ export const metadata: Metadata = {
   alternates: { canonical: "/instant-pricing" },
 };
 
-// The review under the form: an exact excerpt of Rebecca M.'s Google review in
-// lib/reviews. It only shows while it still matches that review word for word.
-const reviewText = "He was able to fix our heater. Where others said we needed to buy a new one. He saved us thousands of dollars.";
-const review = googleReviews.find((r) => r.name === "Rebecca M." && r.text.startsWith(reviewText));
+// The review under the form: an exact excerpt of Chris P.'s Google review (a new
+// heating and AC install) in lib/reviews. It only shows while that review still
+// contains it word for word.
+const reviewText = "The install went flawless and looks great. They walked me through the thermostat settings and insured all systems were working properly before leaving.";
+const review = googleReviews.find((r) => r.name === "Chris P." && r.text.includes(reviewText));
 
 export default function GetPriceSqueeze() {
   return (
