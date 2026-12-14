@@ -47,7 +47,7 @@ export type Need = "repair" | "tune-up" | "new";
 export const needs: { key: Need; title: string; sub: string; price: string }[] = [
   { key: "new", title: "New system", sub: "Furnace, AC, heat pump or mini-split", price: "Free estimate" },
   { key: "repair", title: "Repair", sub: "Something isn’t working right", price: "$129" },
-  { key: "tune-up", title: "Tune-up", sub: "Furnace or AC", price: "From $39" },
+  { key: "tune-up", title: "Tune-up", sub: "Furnace or AC", price: "From $49" },
 ];
 
 export type BookingService = {
@@ -69,7 +69,7 @@ const SERVICE_CALL = "jbt_727fc66baf1d46428422ce7fc92c2059";
 export const bookingServices: BookingService[] = [
   {
     key: "furnace-tune-up", group: "service", need: "tune-up", name: "Furnace tune-up", hcpName: "Heating Tune-Up ($39 Furnace Special)",
-    serviceId: "olit_3fce648b4c90424ba4e48b5d7062687f", price: 3900, priceLabel: "$39",
+    serviceId: "olit_3fce648b4c90424ba4e48b5d7062687f", price: 4900, priceLabel: "$49",
     blurb: "Clean, inspect and tune your furnace before the cold sets in.", jobTypeId: TUNE_UP,
   },
   {

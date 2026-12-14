@@ -1,5 +1,5 @@
 // Content for the service pages built from the shared ServicePage layout.
-// Prices used here: $129 diagnostic, $39 furnace tune-up special,
+// Prices used here: $129 diagnostic, $49 furnace tune-up special,
 // Essential Care Plan (two visits a year, 10% off repairs, waived dispatch fees).
 
 export type ServiceKey =
@@ -185,12 +185,12 @@ export const services: Record<ServiceKey, Service> = {
     href: "/services/heating-tune-up",
     kind: "tune-up",
     parent: { label: "Heating", href: "/heating" },
-    metaTitle: "$39 Furnace Tune-Ups in Utah County & Salt Lake",
-    metaDescription: "Get your furnace cleaned, inspected and tuned before winter for $39, with safety checks and carbon monoxide testing. Utah County and Salt Lake County.",
+    metaTitle: "$49 Furnace Tune-Ups in Utah County & Salt Lake",
+    metaDescription: "Get your furnace cleaned, inspected and tuned before winter for $49, with safety checks and carbon monoxide testing. Utah County and Salt Lake County.",
     h1: "Furnace tune-ups in Utah County and Salt Lake County",
-    heroSub: "Clean, inspect and tune your furnace before the cold sets in. Furnace tune-ups are $39 right now, regularly $129.",
+    heroSub: "Clean, inspect and tune your furnace before the cold sets in. Furnace tune-ups are $49 right now, regularly $129.",
     heroImg: { src: "/images/furnace-install.jpg", alt: "Eco Home technician inspecting the inside of a furnace during a tune-up" },
-    trust: ["$39 furnace tune-up", "Safety checks included", "Smile Guarantee"],
+    trust: ["$49 furnace tune-up", "Safety checks included", "Smile Guarantee"],
     listTitle: "What’s included in a furnace tune-up",
     listIntro: "Your technician checks the parts that keep your furnace safe, efficient and reliable.",
     list: [
@@ -201,7 +201,7 @@ export const services: Record<ServiceKey, Service> = {
       { title: "Filter and thermostat", body: "We check your filter and make sure your thermostat is talking to the furnace correctly." },
       { title: "A clear report", body: "We tell you what we found, what’s in good shape and anything to keep an eye on. No pressure." },
     ],
-    offer: { eyebrow: "Limited-time special", title: "$39 furnace tune-up", body: "Get your furnace ready for winter for $39, regularly $129. It’s the easiest way to catch small problems before they become a no-heat call on the coldest night of the year." },
+    offer: { eyebrow: "Limited-time special", title: "$49 furnace tune-up", body: "Get your furnace ready for winter for $49, regularly $129. It’s the easiest way to catch small problems before they become a no-heat call on the coldest night of the year." },
     stepsTitle: "How a tune-up works",
     steps: [
       { title: "Book online or call", body: "Pick a time that works for you. We’re open 24/7." },
@@ -218,7 +218,7 @@ export const services: Record<ServiceKey, Service> = {
       secondary: { label: "Book a tune-up", href: "BOOK" },
     },
     faqs: [
-      { q: "How much is a furnace tune-up?", a: "Furnace tune-ups are regularly $129, and they’re $39 right now. Essential Care Plan members get a heating and a cooling tune-up every year as part of their plan." },
+      { q: "How much is a furnace tune-up?", a: "Furnace tune-ups are regularly $129, and they’re $49 right now. Essential Care Plan members get a heating and a cooling tune-up every year as part of their plan." },
       { q: "How often should I get my furnace tuned up?", a: "Once a year, ideally in the fall before the cold weather starts." },
       { q: "Does a tune-up help my warranty?", a: "Many manufacturers expect regular maintenance, and keeping a record of yearly tune-ups helps protect your warranty." },
       { q: "What if you find a problem?", a: "We’ll explain what we found and give you a clear, upfront price before any repair. You decide what to do, with no pressure." },
@@ -322,7 +322,7 @@ export const serviceCards: Record<string, { href: string; title: string; blurb: 
   "heat-pumps": { href: "/heat-pumps", title: "Dual-fuel heat pumps", blurb: "Our top pick for Utah homes, with $2,150 in rebates guaranteed.", img: "/images/heat-pumps-pair.jpg", alt: "Two new heat pumps beside a Utah home" },
   "heat-pump-repair": { href: "/services/heat-pump-repair", title: "Heat pump repair", blurb: "Repairs from heat pump specialists, day or night.", img: "/images/tech-heat-pump-brick.jpg", alt: "Technician checking a heat pump", pos: "50% 60%" },
   "mini-splits": { href: "/services/mini-splits", title: "Ductless mini-splits", blurb: "Heating and cooling for basements, additions and garages, from $4,390 after rebates.", img: "/images/aciq-mini-split-heat-pump.jpg", alt: "Ductless mini-split heat pump on a patio" },
-  "heating-tune-up": { href: "/services/heating-tune-up", title: "Furnace tune-ups", blurb: "Clean, inspect and tune your furnace for $39.", img: "/images/furnace-install.jpg", alt: "Technician inspecting a furnace" },
+  "heating-tune-up": { href: "/services/heating-tune-up", title: "Furnace tune-ups", blurb: "Clean, inspect and tune your furnace for $49.", img: "/images/furnace-install.jpg", alt: "Technician inspecting a furnace" },
   "ac-replacement": { href: "/services/ac-replacement", title: "AC replacement", blurb: "Upgrade to a heat pump that cools like an AC and heats too.", img: "/images/tech-heat-pump-install.jpg", alt: "Technician installing a new heat pump", pos: "60% 50%" },
   "ac-repair": { href: "/services/ac-repair", title: "AC repair", blurb: "24/7 repairs with a $129 diagnostic and an upfront price.", img: "/images/ac-repair-techs-overhead.jpg", alt: "Two technicians repairing an air conditioner" },
   "cooling-tune-up": { href: "/services/cooling-tune-up", title: "AC tune-ups", blurb: "Clean, test and tune your AC or heat pump for $129.", img: "/images/tech-wiring-capacitor.jpg", alt: "Technician testing an outdoor unit", pos: "45% 50%" },

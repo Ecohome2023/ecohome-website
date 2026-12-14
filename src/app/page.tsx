@@ -23,7 +23,7 @@ const services = [
 const specials = [
   { price: "0%", title: "Interest for 12 months", body: "Get the system you need now with $0 down and 0% interest for 12 months.", fine: `Subject to credit approval. Financing provided by ${site.financingPartner}.`, cta: "Book a free estimate", href: site.bookLinks.estimate },
   { price: "$2,150", title: "Guaranteed heat pump rebates", body: "Get $2,150 in rebates guaranteed when you purchase a new heat pump from Eco Home. We file all the paperwork for you.", fine: "Applies to qualifying heat pump purchases.", cta: "Get instant pricing", href: site.instantPricingUrl, more: { label: "How the rebates work", href: "/rebates/rocky-mountain-power-wattsmart" } },
-  { price: "$39", title: "Furnace tune-up", body: "Clean, inspect and tune your furnace before the cold sets in.", fine: "", cta: "Claim this offer", href: site.bookLinks.furnaceTuneUp },
+  { price: "$49", title: "Furnace tune-up", body: "Clean, inspect and tune your furnace before the cold sets in.", fine: "", cta: "Claim this offer", href: site.bookLinks.furnaceTuneUp },
 ];
 
 const planBenefits = [
