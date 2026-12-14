@@ -5,7 +5,7 @@ import { OverviewPage } from "@/components/OverviewPage";
 
 export const metadata: Metadata = pageMeta({
   title: "Heating Services in Utah County & Salt Lake",
-  description: "Furnace replacement and repair, heat pumps, mini-splits and $39 furnace tune-ups in Utah County and Salt Lake County. Open 24/7, permits on every job.",
+  description: "Furnace replacement and repair, heat pumps, mini-splits and $49 furnace tune-ups in Utah County and Salt Lake County. Open 24/7, permits on every job.",
   path: "/heating",
 });
 
@@ -20,7 +20,7 @@ const faqs = [
   },
   {
     "q": "How much does a furnace tune-up cost?",
-    "a": "Furnace tune-ups are regularly $129, and they’re $39 right now. Essential Care Plan members get a heating and a cooling tune-up every year."
+    "a": "Furnace tune-ups are regularly $129, and they’re $49 right now. Essential Care Plan members get a heating and a cooling tune-up every year."
   },
   {
     "q": "How much does a new furnace cost?",
