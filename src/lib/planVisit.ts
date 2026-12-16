@@ -77,3 +77,31 @@ export async function schedulePlanVisit(id: string, slot: Slot) {
     }),
   });
 }
+
+// Short plan links for texts (/v/281-ff488d): the visit job's invoice number, a dash, and
+// the first 6 characters of its id. The id part is what keeps the link unguessable; the
+// invoice number is only how we find the job. The long /plan/<id> link still works.
+export const SHORT_CODE_RE = /^([0-9]+(?:-[0-9]+)?)-([0-9a-f]{6})$/;
+
+export function shortCode(invoiceNumber: string, id: string): string {
+  return `${invoiceNumber}-${id.replace(/^job_/, "").slice(0, 6)}`;
+}
+
+// Find the visit a short code points at: an unscheduled or scheduled job with that
+// invoice number whose id starts with the code's six characters. Returns the id without "job_".
+export async function resolveShortCode(code: string): Promise<string | null> {
+  const m = SHORT_CODE_RE.exec(code.toLowerCase());
+  if (!m) return null;
+  const [, invoice, prefix] = m;
+  for (const status of ["unscheduled", "scheduled"]) {
+    for (let page = 1; page <= 10; page++) {
+      const d = await hcp<{ jobs: { id: string; invoice_number: string }[]; total_pages: number }>(
+        `/jobs?work_status%5B%5D=${status}&page_size=100&page=${page}`,
+      );
+      const hit = d.jobs.find((j) => j.invoice_number === invoice && j.id.replace(/^job_/, "").startsWith(prefix));
+      if (hit) return hit.id.replace(/^job_/, "");
+      if (page >= d.total_pages) break;
+    }
+  }
+  return null;
+}
