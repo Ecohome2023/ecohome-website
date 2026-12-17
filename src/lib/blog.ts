@@ -9,8 +9,12 @@ export type Post = {
   seoTitle?: string; // shorter title for Google results, under 49 characters
   description: string; // under 155 characters, used for Google and the blog index
   date: string; // YYYY-MM-DD
+  updated?: string; // YYYY-MM-DD, when the post was last revised
   img?: { src: string; alt: string };
   html: string;
+  // Questions answered at the end of the post, also sent to Google and AI
+  // assistants as FAQ structured data. Plain text answers.
+  faqs?: { q: string; a: string }[];
 };
 
 export const posts: Post[] = data;

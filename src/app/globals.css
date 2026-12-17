@@ -97,6 +97,10 @@ details > summary::-webkit-details-marker { display: none; }
 .post a:hover { color: var(--color-ink); }
 .post strong { color: var(--color-ink); }
 .post img { border-radius: 1rem; }
+.post .table-wrap { overflow-x: auto; }
+.post table { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.5; }
+.post th, .post td { text-align: left; padding: 0.6rem 0.75rem; border-bottom: 1px solid color-mix(in srgb, var(--color-ink) 15%, transparent); vertical-align: top; }
+.post th { color: var(--color-ink); font-weight: 800; }
 
 /* Instant estimate: each question slides in */
 @media (prefers-reduced-motion: no-preference) {

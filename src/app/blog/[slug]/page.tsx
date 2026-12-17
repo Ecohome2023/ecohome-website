@@ -31,11 +31,19 @@ export default async function BlogPost({ params }: PageProps<"/blog/[slug]">) {
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    dateModified: post.updated ?? post.date,
     author: { "@type": "Organization", name: site.name },
     publisher: { "@id": `${site.url}/#business` },
     mainEntityOfPage: `${site.url}/blog/${post.slug}`,
     ...(post.img ? { image: `${site.url}${post.img.src}` } : {}),
   };
+  const faqSchema = post.faqs?.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: post.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      }
+    : null;
 
   return (
     <>
@@ -47,7 +55,9 @@ export default async function BlogPost({ params }: PageProps<"/blog/[slug]">) {
               <Link href="/blog" className="hover:underline">Blog</Link>
             </nav>
             <h1 className="display mt-3 text-4xl sm:text-5xl">{post.title}</h1>
-            <p className="mt-4 font-semibold text-white/70">{formatDate(post.date)} · {site.name}</p>
+            <p className="mt-4 font-semibold text-white/70">
+              {post.updated && post.updated !== post.date ? `Updated ${formatDate(post.updated)}` : formatDate(post.date)} · {site.name}
+            </p>
           </div>
         </header>
         {post.img && (
@@ -58,6 +68,17 @@ export default async function BlogPost({ params }: PageProps<"/blog/[slug]">) {
           </div>
         )}
         <div className="post mx-auto max-w-3xl px-4 py-12 sm:px-6" dangerouslySetInnerHTML={{ __html: post.html }} />
+        {post.faqs?.length ? (
+          <section className="post mx-auto max-w-3xl px-4 pb-14 sm:px-6" aria-labelledby="post-faqs">
+            <h2 id="post-faqs" style={{ marginTop: 0 }}>Common questions</h2>
+            {post.faqs.map((f) => (
+              <div key={f.q}>
+                <h3>{f.q}</h3>
+                <p>{f.a}</p>
+              </div>
+            ))}
+          </section>
+        ) : null}
       </article>
 
       <section className="bg-teal text-white">
@@ -78,6 +99,7 @@ export default async function BlogPost({ params }: PageProps<"/blog/[slug]">) {
       </section>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
     </>
   );
 }
