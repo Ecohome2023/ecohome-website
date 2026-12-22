@@ -306,7 +306,7 @@ export default function AcReplacement() {
             <h2 className="display text-4xl sm:text-5xl">See your heat pump price today</h2>
             <p className="mt-4 max-w-lg text-lg text-white/85">
               $2,150 in rebates guaranteed, $0 down and 0% interest for 12 months, and every install backed by our{" "}
-              <Link href="/smile-guarantee" className="font-bold text-white underline underline-offset-4">Smile Guarantee</Link>.
+              <Link href="/smile-guarantee" className="font-bold text-white underline underline-offset-4">Smile Guarantee</Link>, with 10 years of labor coverage.
             </p>
           </div>
           <div className="grid gap-3">
