@@ -191,7 +191,7 @@ export default function PriceLanding() {
           <div className="text-center md:text-left">
             <h2 className="display text-3xl sm:text-4xl">Homeowners love the comfort</h2>
             <p className="mt-3 text-lg leading-relaxed text-ink/85">
-              Rated {site.rating.value} stars from {site.rating.count} Google reviews. Every install is backed by our Smile Guarantee.
+              Rated {site.rating.value} stars from {site.rating.count} Google reviews. Every install is backed by our Smile Guarantee, with 10 years of labor coverage.
             </p>
             <div className="mt-6 flex justify-center md:justify-start">
               <GetPriceButton />
@@ -207,7 +207,7 @@ export default function PriceLanding() {
             <p className="wrap-type text-xl text-ink" style={{ textShadow: "none" }}>Smile Guarantee</p>
             <h2 className="display mt-2 text-3xl text-ink sm:text-4xl">You smile, or we fix it free</h2>
             <p className="mx-auto mt-3 max-w-xl text-lg text-ink/85 md:mx-0">
-              For one full year, if anything goes wrong with the work we did, we come back and make it right. No trip charge, no diagnostic fee, no surprise bill.
+              We cover the labor on your new system for 10 years. If something goes wrong with our work, we come back and make it right. No trip charge, no diagnostic fee, no surprise bill.
             </p>
             <div className="mt-6 flex justify-center md:justify-start">
               <GetPriceButton />

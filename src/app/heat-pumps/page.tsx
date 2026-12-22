@@ -312,7 +312,7 @@ export default function HeatPumps() {
             <h2 className="display text-4xl sm:text-5xl">Homeowners love the comfort</h2>
             <p className="mt-4 text-lg leading-relaxed text-ink/85">
               Rated {site.rating.value} stars from {site.rating.count} Google reviews. Every install is backed by our{" "}
-              <Link href="/smile-guarantee" className="font-bold text-teal underline underline-offset-4">Smile Guarantee</Link>.
+              <Link href="/smile-guarantee" className="font-bold text-teal underline underline-offset-4">Smile Guarantee</Link>, with 10 years of labor coverage.
             </p>
             <a href={site.googleMapsUrl} className="mt-6 inline-block font-bold text-teal underline underline-offset-4 hover:text-ink">Read our Google reviews</a>
           </div>

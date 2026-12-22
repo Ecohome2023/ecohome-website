@@ -4,13 +4,17 @@ import Image from "next/image";
 import { site } from "@/lib/site";
 import { CheckIcon, PhoneIcon } from "@/components/icons";
 
-export const metadata: Metadata = pageMeta({ title: "Smile Guarantee: 1-Year Workmanship Guarantee", description: "Our Smile Guarantee: for one year, if anything goes wrong with HVAC work we did, we come back and fix it free, with no trip or diagnostic charge.", path: "/smile-guarantee" });
+export const metadata: Metadata = pageMeta({ title: "Smile Guarantee: 10-Year Labor on New Installs", description: "Our Smile Guarantee: 10 years of labor and workmanship on new systems we install, and one year on repairs and tune-ups, with no trip or diagnostic charge.", path: "/smile-guarantee" });
 
 // Terms drafted with John on 2026-10-06. Attorney review pending before launch.
 const promises = [
   {
-    title: "One full year on our workmanship",
-    body: "If anything goes wrong with the heating or cooling work we performed, we come back and fix it free. Parts and labor for the fix are on us.",
+    title: "10 years of labor on new installs",
+    body: "If any part of a new system we installed needs repair in the first 10 years, we cover the labor, including any problem caused by our installation. The manufacturer’s warranty covers the parts.",
+  },
+  {
+    title: "One full year on repairs and tune-ups",
+    body: "If anything goes wrong with the repair or tune-up work we performed, we come back and fix it free. Parts and labor for the fix are on us.",
   },
   {
     title: "No charge to come out",
@@ -22,30 +26,31 @@ const promises = [
   },
   {
     title: "Stays with your home",
-    body: "Selling your house? The guarantee transfers to the new owner for the rest of the year.",
+    body: "Selling your house? The guarantee transfers to the new owner for the time that’s left on it.",
   },
 ];
 
 const steps = [
-  { title: "Call us", body: `Call ${site.phone} any time within one year of your completed service. We’re open 24/7.` },
+  { title: "Call us", body: `Call ${site.phone} any time within 10 years of a new install, or one year of a repair or tune-up. We’re open 24/7.` },
   { title: "We inspect it", body: "A technician comes out to find the cause, with no trip or diagnostic charge." },
-  { title: "We fix it free", body: "If the problem is with the work we did, we fix it at no cost to you." },
+  { title: "We fix it free", body: "If the problem is with the work we did, we fix it at no cost to you. On a new system we installed, the labor is covered for any repair it needs." },
 ];
 
 const notCovered = [
   "Fixing the problem is on us. Repairs to surrounding areas of your home, like drywall or flooring, are not included.",
-  "Equipment defects covered by the manufacturer’s warranty (we’ll help you file the claim)",
+  "Replacement parts and equipment covered by the manufacturer’s warranty (we’ll help you file the claim). On new systems we installed, our labor is still covered for 10 years.",
   "Problems unrelated to the work we performed",
   "Damage from misuse, accidents, or work done by someone else",
 ];
 
 const terms = [
-  "The guarantee lasts one year from the date your service was completed.",
+  "New system installs: labor and workmanship are covered for 10 years from the date your install was completed.",
+  "Repairs and tune-ups: our work is covered for one year from the date your service was completed.",
   "It covers the HVAC work Eco Home performed at your property.",
-  "Contact us within the one-year period and give us the chance to inspect and fix the problem before anyone else works on it.",
+  "Contact us within your guarantee period and give us the chance to inspect and fix the problem before anyone else works on it.",
   "Applies to invoices paid in full.",
-  "The remedy is repair of our work. The guarantee does not include cash refunds.",
-  "If you sell your home, the guarantee transfers to the new owner for the remainder of the one-year period.",
+  "The remedy is repair of our work and, on new installs, the labor to repair your system. The guarantee does not include cash refunds.",
+  "If you sell your home, the guarantee transfers to the new owner for the remainder of the guarantee period.",
 ];
 
 export default function SmileGuarantee() {
@@ -57,7 +62,7 @@ export default function SmileGuarantee() {
             <p className="wrap-type text-2xl">Smile Guarantee</p>
             <h1 className="display mt-3 text-5xl sm:text-6xl">You smile, or we fix it free</h1>
             <p className="mt-5 max-w-xl text-xl font-medium leading-relaxed text-white">
-              For one full year, if anything goes wrong with the work we did, we come back and make it right. No trip charge, no diagnostic fee, no surprise bill.
+              We cover the labor on new systems we install for 10 years, and our repairs and tune-ups for one year. If something goes wrong with our work, we come back and make it right. No trip charge, no diagnostic fee, no surprise bill.
             </p>
           </div>
           <div className="mx-auto w-48 sm:w-60 md:w-full md:max-w-xs">

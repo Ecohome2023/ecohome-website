@@ -13,10 +13,16 @@ function SmartLink({ href, className, children }: { href: string; className: str
   return url.startsWith("/") ? <Link href={url} className={className}>{children}</Link> : <a href={url} className={className}>{children}</a>;
 }
 
-const whyUs = [
+const whyUs = (kind: Service["kind"]) => [
   { title: "Open 24/7", body: "Nights, weekends and holidays. Call or book online any time." },
   { title: "Upfront pricing", body: "You see the price before any work starts." },
-  { title: "Smile Guarantee", body: "One year on our workmanship. If it’s not right, we fix it free." },
+  {
+    title: "Smile Guarantee",
+    body:
+      kind === "install"
+        ? "10 years of labor and workmanship. If your new system needs a repair, the labor is free."
+        : "One year on our workmanship. If it’s not right, we fix it free.",
+  },
   { title: "Licensed and insured", body: `Utah contractor license #${site.license}.` },
 ];
 
@@ -156,7 +162,7 @@ export function ServicePage({ service: s }: { service: Service }) {
           <div className="rounded-2xl bg-ink p-7 text-white lg:sticky lg:top-32">
             <h2 className="text-2xl font-extrabold">Why homeowners choose Eco Home</h2>
             <ul className="mt-6 space-y-5">
-              {whyUs.map((w) => (
+              {whyUs(s.kind).map((w) => (
                 <li key={w.title} className="flex gap-3">
                   <CheckIcon className="mt-1 h-5 w-5 shrink-0 text-sky" />
                   <span>

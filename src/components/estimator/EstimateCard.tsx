@@ -36,7 +36,7 @@ const benefits = [
   { t: "Permit pulled", d: "Not every HVAC company pulls permits. We do on every job.", r: "Included" },
   { t: "Rebate filing", d: "We file your Rocky Mountain Power and Enbridge rebates for you", r: "Included" },
   { t: "Old equipment hauled away", d: "And we leave your home cleaner than we found it", r: "Included" },
-  { t: "Smile Guarantee", d: "One year on our workmanship. If anything goes wrong, we fix it free.", r: "Included" },
+  { t: "Smile Guarantee", d: "10 years of labor and workmanship. If your new system needs a repair, the labor is free.", r: "Included" },
 ];
 
 export function EstimateCard({ type, tons }: { type: EstimateType; tons: Tons }) {
