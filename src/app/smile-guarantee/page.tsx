@@ -4,13 +4,13 @@ import Image from "next/image";
 import { site } from "@/lib/site";
 import { CheckIcon, PhoneIcon } from "@/components/icons";
 
-export const metadata: Metadata = pageMeta({ title: "Smile Guarantee: 10-Year Labor on New Installs", description: "Our Smile Guarantee: 10 years of labor and workmanship on new systems we install, and one year on repairs and tune-ups, with no trip or diagnostic charge.", path: "/smile-guarantee" });
+export const metadata: Metadata = pageMeta({ title: "Smile Guarantee: 10-Year Labor on New Installs", description: "Our Smile Guarantee: 10 years of labor and workmanship on new systems installed starting in 2027, and one year on repairs and tune-ups, with no trip or diagnostic charge.", path: "/smile-guarantee" });
 
 // Terms drafted with John on 2026-10-06. Attorney review pending before launch.
 const promises = [
   {
     title: "10 years of labor on new installs",
-    body: "If any part of a new system we installed needs repair in the first 10 years, we cover the labor, including any problem caused by our installation. The manufacturer’s warranty covers the parts.",
+    body: "Starting with 2027 installs: if any part of a new system we installed needs repair in the first 10 years, we cover the labor, including any problem caused by our installation. The manufacturer’s warranty covers the parts.",
   },
   {
     title: "One full year on repairs and tune-ups",
@@ -31,25 +31,26 @@ const promises = [
 ];
 
 const steps = [
-  { title: "Call us", body: `Call ${site.phone} any time within 10 years of a new install, or one year of a repair or tune-up. We’re open 24/7.` },
+  { title: "Call us", body: `Call ${site.phone} any time during your guarantee period. We’re open 24/7.` },
   { title: "We inspect it", body: "A technician comes out to find the cause, with no trip or diagnostic charge." },
-  { title: "We fix it free", body: "If the problem is with the work we did, we fix it at no cost to you. On a new system we installed, the labor is covered for any repair it needs." },
+  { title: "We fix it free", body: "If the problem is with the work we did, we fix it at no cost to you. If your new system has 10-year labor coverage, the labor is covered for any repair it needs." },
 ];
 
 const notCovered = [
   "Fixing the problem is on us. Repairs to surrounding areas of your home, like drywall or flooring, are not included.",
-  "Replacement parts and equipment covered by the manufacturer’s warranty (we’ll help you file the claim). On new systems we installed, our labor is still covered for 10 years.",
+  "Replacement parts and equipment covered by the manufacturer’s warranty (we’ll help you file the claim). On new systems with 10-year labor coverage, our labor is still covered.",
   "Problems unrelated to the work we performed",
   "Damage from misuse, accidents, or work done by someone else",
 ];
 
 const terms = [
-  "New system installs: labor and workmanship are covered for 10 years from the date your install was completed.",
+  "New systems installed on or after January 1, 2027: labor and workmanship are covered for 10 years from the date your install was completed.",
+  "New systems installed before January 1, 2027: our installation work is covered for one year from the date your install was completed. If your Eco Home estimate lists a longer warranty, the longer warranty applies.",
   "Repairs and tune-ups: our work is covered for one year from the date your service was completed.",
   "It covers the HVAC work Eco Home performed at your property.",
   "Contact us within your guarantee period and give us the chance to inspect and fix the problem before anyone else works on it.",
   "Applies to invoices paid in full.",
-  "The remedy is repair of our work and, on new installs, the labor to repair your system. The guarantee does not include cash refunds.",
+  "The remedy is repair of our work and, on new systems with 10-year labor coverage, the labor to repair your system. The guarantee does not include cash refunds.",
   "If you sell your home, the guarantee transfers to the new owner for the remainder of the guarantee period.",
 ];
 
@@ -62,7 +63,7 @@ export default function SmileGuarantee() {
             <p className="wrap-type text-2xl">Smile Guarantee</p>
             <h1 className="display mt-3 text-5xl sm:text-6xl">You smile, or we fix it free</h1>
             <p className="mt-5 max-w-xl text-xl font-medium leading-relaxed text-white">
-              We cover the labor on new systems we install for 10 years, and our repairs and tune-ups for one year. If something goes wrong with our work, we come back and make it right. No trip charge, no diagnostic fee, no surprise bill.
+              Starting with 2027 installs, we cover the labor on new systems for 10 years. We cover our repairs and tune-ups for one year. If something goes wrong with our work, we come back and make it right. No trip charge, no diagnostic fee, no surprise bill.
             </p>
           </div>
           <div className="mx-auto w-48 sm:w-60 md:w-full md:max-w-xs">
